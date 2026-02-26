@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manual do Programador 2026 - 7 Pilares</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-dark: #0f172a;
+            --accent: #38bdf8;
+            --card-bg: #1e293b;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-dark);
+            color: #f1f5f9;
+            scroll-behavior: smooth;
+        }
+        .code-font { font-family: 'Fira Code', monospace; }
+        .pilar-card {
+            transition: transform 0.3s ease, border-color 0.3s ease;
+            border: 1px solid transparent;
+        }
+        .pilar-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--accent);
+        }
+        .gradient-text {
+            background: linear-gradient(90deg, #38bdf8, #818cf8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .quiz-option {
+            background: #334155;
+            transition: all 0.2s;
+            cursor: pointer;
+        }
+        .quiz-option:hover {
+            background: #475569;
+        }
+        .correct { border: 2px solid #22c55e !important; background: #064e3b !important; }
+        .wrong { border: 2px solid #ef4444 !important; background: #7f1d1d !important; }
+        .disabled { pointer-events: none; opacity: 0.6; }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Header -->
+    <header class="py-20 px-6 text-center border-b border-slate-800">
+        <h1 class="text-5xl md:text-7xl font-extrabold mb-4 gradient-text uppercase tracking-tighter">O Programador 2026</h1>
+        <p class="text-xl text-slate-400 max-w-2xl mx-auto">A evolução do desenvolvedor na era da Inteligência Artificial: Menos código, mais engenharia.</p>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-6xl mx-auto px-6 py-16">
+        
+        <section class="grid md:grid-cols-2 gap-12 items-center mb-24">
+            <div>
+                <h2 class="text-3xl font-bold mb-6 border-l-4 border-sky-500 pl-4">A Nova Realidade</h2>
+                <p class="text-slate-300 mb-4 text-lg">Em 2026, decorar sintaxe tornou-se uma habilidade de baixo valor. Com a maturidade de IAs generativas e agentes autônomos, o papel do programador mudou de "escrevente de código" para <strong>"Arquiteto de Soluções"</strong>.</p>
+                <p class="text-slate-400">Não basta mais clonar interfaces; é preciso entender o fluxo de dados, a segurança e a escalabilidade do que as máquinas produzem.</p>
+            </div>
+            <div class="bg-slate-800 p-8 rounded-2xl shadow-2xl border border-slate-700">
+                <h3 class="code-font text-sky-400 mb-4 font-bold"># Manifesto_2026</h3>
+                <ul class="space-y-3 text-sm code-font">
+                    <li>> Lógica > Sintaxe</li>
+                    <li>> Arquiteto > Pedreiro Digital</li>
+                    <li>> Segurança > Velocidade</li>
+                    <li>> Problemas Reais > Portfólio de Clones</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Os 7 Pilares -->
+        <h2 class="text-4xl font-bold text-center mb-16">Os 7 Pilares da Evolução</h2>
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-32">
+            
+            <div class="pilar-card bg-slate-800 p-6 rounded-xl">
+                <span class="text-sky-500 text-4xl font-black mb-4 block">01</span>
+                <h3 class="text-xl font-bold mb-2">Lógica Implacável</h3>
+                <p class="text-slate-400 text-sm">A IA alucina. Sem base lógica, você não audita o código gerado. Entender fluxos de dados é a sua única proteção contra o erro sistêmico.</p>
+            </div>
+
+            <div class="pilar-card bg-slate-800 p-6 rounded-xl">
+                <span class="text-sky-500 text-4xl font-black mb-4 block">02</span>
+                <h3 class="text-xl font-bold mb-2">Inglês Técnico</h3>
+                <p class="text-slate-400 text-sm">O inglês é a nova linguagem de programação (Prompt Engineering). Descrever problemas complexos com precisão separa o sênior do iniciante.</p>
+            </div>
+
+            <div class="pilar-card bg-slate-800 p-6 rounded-xl">
+                <span class="text-sky-500 text-4xl font-black mb-4 block">03</span>
+                <h3 class="text-xl font-bold mb-2">Linguagem Mãe</h3>
+                <p class="text-slate-400 text-sm">Foque em Python (IA/Dados) ou TypeScript (Interfaces). A tipagem estática não é mais opcional, é lei para manter sistemas robustos.</p>
+            </div>
+
+            <div class="pilar-card bg-slate-800 p-6 rounded-xl">
+                <span class="text-sky-500 text-4xl font-black mb-4 block">04</span>
+                <h3 class="text-xl font-bold mb-2">Nuvem e Deploy</h3>
+                <p class="text-slate-400 text-sm">O código não existe se não estiver no mundo. Entender Docker, Kubernetes e integrações de APIs é o "encanamento" essencial do sistema.</p>
+            </div>
+
+            <div class="pilar-card bg-slate-800 p-6 rounded-xl">
+                <span class="text-sky-500 text-4xl font-black mb-4 block">05</span>
+                <h3 class="text-xl font-bold mb-2">Cibersegurança</h3>
+                <p class="text-slate-400 text-sm">Mais código gerado por IA significa mais brechas automáticas. Estudar OWASP Top 10 e proteção de dados é o que garante seu emprego.</p>
+            </div>
+
+            <div class="pilar-card bg-slate-800 p-6 rounded-xl">
+                <span class="text-sky-500 text-4xl font-black mb-4 block">06</span>
+                <h3 class="text-xl font-bold mb-2">Resolução Real</h3>
+                <p class="text-slate-400 text-sm">Fuja dos clones de redes sociais. Resolva dores reais (automação financeira, logística, saúde). O valor está no problema resolvido.</p>
+            </div>
+
+        </div>
+
+        <!-- Quiz Section -->
+        <section id="quiz-container" class="max-w-3xl mx-auto bg-slate-800 p-10 rounded-3xl border border-slate-700 shadow-2xl">
+            <h2 class="text-3xl font-bold mb-8 text-center">Teste seus Conhecimentos</h2>
+            <div id="questions-list"></div>
+            
+            <div class="mt-10 text-center">
+                <button id="btn-calcular" onclick="checkQuiz()" class="bg-sky-500 hover:bg-sky-600 text-white font-bold py-4 px-10 rounded-full transition-all shadow-lg hover:shadow-sky-500/50">
+                    Calcular Minha Nota
+                </button>
+                <div id="resultado" class="mt-8 text-2xl font-bold hidden"></div>
+                <button id="btn-restart" onclick="location.reload()" class="mt-4 text-slate-400 hover:text-white underline text-sm block mx-auto">Reiniciar Quiz (Novas Perguntas)</button>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="py-12 border-t border-slate-800 text-center text-slate-500 text-sm">
+        &copy; Halex System&reg
+    </footer>
+
+    <script>
+        // Banco de Dados de Perguntas (Total: 20 para garantir 40% de renovação a cada refresh de 10)
+        const totalPool = [
+            { q: "Qual é o pilar número 1 para programadores em 2026?", options: ["Decoração de sintaxe", "Lógica de programação", "Velocidade de digitação", "Uso de bibliotecas legadas"], a: 1 },
+            { q: "Por que a IA torna a lógica ainda mais importante?", options: ["Porque a IA não sabe programar", "Porque a IA pode alucinar e gerar bugs graves", "Porque a IA exige código em binário", "Porque a IA só entende fluxogramas"], a: 1 },
+            { q: "Em 2026, qual papel o programador deve assumir?", options: ["Pedreiro Digital", "Copiador de Código", "Arquiteto de Cavernas/Sistemas", "Digitador de Documentação"], a: 2 },
+            { q: "Sobre o Inglês Técnico, qual sua nova função principal?", options: ["Apenas ler manuais", "Assistir filmes sem legenda", "Engenharia de Prompt (falar com máquinas)", "Traduzir comentários de código"], a: 2 },
+            { q: "Qual linguagem é recomendada para IA e Backend em 2026?", options: ["PHP 5.0", "Python", "Fortran", "ActionScript"], a: 1 },
+            { q: "O que significa 'VB Coding' no contexto atual?", options: ["Visual Basic Coding", "Voice-Based Coding / Engenharia de Prompt", "Very Basic Coding", "Virtual Box Coding"], a: 1 },
+            { q: "Por que projetos 'Clone de Netflix' perderam o valor?", options: ["Porque as pessoas pararam de ver filmes", "Porque a IA faz isso em segundos", "Porque o design mudou muito", "Porque as APIs são pagas"], a: 1 },
+            { q: "Qual é a base essencial do 'Pilar 4: Cloud e Deploy'?", options: ["Apenas usar pendrives", "Docker e Containers", "Instalar no Windows 7", "Formatar o computador"], a: 1 },
+            { q: "O que o programador deve responder sobre segurança na entrevista?", options: ["'Eu não me importo com isso'", "'A IA cuida de tudo'", "'Eu garanto que o código da IA seja seguro e legal'", "'Segurança é trabalho do RH'"], a: 2 },
+            { q: "Qual a importância das Soft Skills em 2026?", options: ["Nenhuma, só o código importa", "Apenas para conseguir aumentos", "Negociar requisitos e lidar com empatia técnica", "Para poder trabalhar sozinho"], a: 2 },
+            { q: "Em TypeScript, o que passou a ser considerado 'lei' em 2026?", options: ["Ignorar erros", "Tipagem estática", "Usar apenas variáveis 'any'", "Não usar classes"], a: 1 },
+            { q: "O que é um 'Encanador de APIs'?", options: ["Alguém que limpa servidores", "Programador que conecta serviços e fluxos de dados", "Especialista em hardware", "Desenvolvedor de jogos retro"], a: 1 },
+            { q: "Qual o foco do pilar 6 (Resolução de Problemas)?", options: ["Fazer sites bonitos", "Resolver dores reais do mercado", "Participar de maratonas de código", "Estudar história da computação"], a: 1 },
+            { q: "Sobre segurança, o que o termo 'OWASP Top 10' refere?", options: ["As 10 linguagens mais rápidas", "Os 10 maiores riscos de segurança web", "Os 10 melhores teclados", "As 10 melhores empresas"], a: 1 },
+            { q: "Como o programador deve usar a IA para estudar?", options: ["Deixar ela fazer toda a lição", "Ignorar a IA completamente", "Usar a IA para explicar o dever de casa, não apenas fazer", "Usar para gerar spam"], a: 2 },
+            { q: "Qual clã de linguagens domina o mercado junto com Python?", options: ["C++ e Pascal", "JavaScript / TypeScript", "Ruby e COBOL", "Assembly e Rust"], a: 1 },
+            { q: "O que é 'Empatia Técnica'?", options: ["Gostar de máquinas", "Entender a frustração do usuário final", "Saber consertar hardware", "Programar sem erros"], a: 1 },
+            { q: "Por que 'rodar na minha máquina' não é mais aceitável?", options: ["Porque os computadores estragam", "Porque a computação agora é distribuída e na nuvem", "Porque o Windows é melhor", "Porque as telas são maiores"], a: 1 },
+            { q: "O que garante que o programador não seja substituído?", options: ["Digitar 200 palavras por minuto", "Saber inverter árvores binárias no papel", "Capacidade crítica, auditoria e ética", "Não usar o Copilot"], a: 2 },
+            { q: "Qual é o 'Fim' de um software segundo o vídeo?", options: ["O código limpo", "A utilidade/solução do problema", "O lucro da empresa", "A beleza da interface"], a: 1 }
+        ];
+
+        let selectedQuestions = [];
+
+        function initQuiz() {
+            // Sorteia 10 questões do pool total
+            // Isso garante que a cada refresh, as questões mudem (40% de 10 é 4, aqui temos pool de 20, então muda muito mais)
+            const shuffled = [...totalPool].sort(() => 0.5 - Math.random());
+            selectedQuestions = shuffled.slice(0, 10);
+
+            const container = document.getElementById('questions-list');
+            container.innerHTML = '';
+
+            selectedQuestions.forEach((item, index) => {
+                const qDiv = document.createElement('div');
+                qDiv.className = "mb-8 p-6 bg-slate-900/50 rounded-2xl border border-slate-700";
+                
+                let optionsHtml = '';
+                item.options.forEach((opt, optIndex) => {
+                    optionsHtml += `
+                        <div class="quiz-option p-4 rounded-xl mt-3 border border-slate-600 flex items-center gap-3" 
+                             onclick="selectOption(${index}, ${optIndex})" 
+                             id="q${index}o${optIndex}">
+                            <div class="w-5 h-5 border-2 border-slate-500 rounded-full flex-shrink-0 radio-circle"></div>
+                            <span class="text-sm md:text-base">${opt}</span>
+                        </div>
+                    `;
+                });
+
+                qDiv.innerHTML = `
+                    <p class="font-bold text-lg mb-4"><span class="text-sky-400 mr-2">#${index + 1}</span> ${item.q}</p>
+                    <div class="options-container">${optionsHtml}</div>
+                `;
+                container.appendChild(qDiv);
+            });
+        }
+
+        let userAnswers = new Array(10).fill(null);
+
+        function selectOption(qIdx, optIdx) {
+            if (document.getElementById('btn-calcular').classList.contains('disabled')) return;
+
+            // Remove previous selection visual
+            for (let i = 0; i < 4; i++) {
+                const el = document.getElementById(`q${qIdx}o${i}`);
+                if (el) {
+                    el.classList.remove('border-sky-500', 'bg-slate-700');
+                    el.querySelector('.radio-circle').classList.remove('bg-sky-500', 'border-sky-500');
+                }
+            }
+
+            // Add new selection visual
+            const selected = document.getElementById(`q${qIdx}o${optIdx}`);
+            selected.classList.add('border-sky-500', 'bg-slate-700');
+            selected.querySelector('.radio-circle').classList.add('bg-sky-500', 'border-sky-500');
+            
+            userAnswers[qIdx] = optIdx;
+        }
+
+        function checkQuiz() {
+            const unanswered = userAnswers.includes(null);
+            if (unanswered) {
+                alert("Por favor, responda todas as 10 perguntas antes de calcular!");
+                return;
+            }
+
+            let score = 0;
+            selectedQuestions.forEach((item, index) => {
+                const isCorrect = userAnswers[index] === item.a;
+                if (isCorrect) score++;
+
+                // Color correct and wrong
+                const correctEl = document.getElementById(`q${index}o${item.a}`);
+                correctEl.classList.add('correct');
+
+                if (!isCorrect) {
+                    const wrongEl = document.getElementById(`q${index}o${userAnswers[index]}`);
+                    wrongEl.classList.add('wrong');
+                }
+            });
+
+            // Disable button and UI
+            const btn = document.getElementById('btn-calcular');
+            btn.classList.add('disabled');
+            btn.innerText = "Nota Calculada";
+            btn.disabled = true;
+
+            const resDiv = document.getElementById('resultado');
+            resDiv.classList.remove('hidden');
+            resDiv.innerHTML = `Você acertou <span class="text-sky-400">${score}/10</span> questões! <br> 
+                                <span class="text-sm font-normal text-slate-400">${score >= 7 ? 'Excelente! Você está pronto para 2026.' : 'Continue estudando os pilares para evoluir.'}</span>`;
+            
+            resDiv.scrollIntoView({ behavior: 'smooth' });
+        }
+
+        window.onload = initQuiz;
+    </script>
+</body>
+</html>
